@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 362" width="1400" height="362" role="img" aria-labelledby="name">
+<title id="name">Weigh priorities, learn from one case, plan in phases, test each phase and give the next project reusable tools.</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .pulse{animation:flow 10s linear infinite}
+  .halo{animation:glow 10s ease-in-out infinite}
+}
+@keyframes flow{to{stroke-dashoffset:-1000}}
+@keyframes glow{0%,12%,100%{opacity:.15}5%{opacity:.88}}
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#80cbba" opacity=".19"/></pattern>
+</defs>
+<rect width="1400" height="362" rx="20" fill="#082427"/>
+<rect width="1400" height="362" rx="20" fill="url(#dots)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M180 98H1220Q1363 98 1363 176V247Q1363 304 1306 304H94Q37 304 37 247V176Q37 98 180 98" stroke="#42746c" stroke-width="3"/>
+  <path class="pulse" d="M180 98H1220Q1363 98 1363 176V247Q1363 304 1306 304H94Q37 304 37 247V176Q37 98 180 98" pathLength="1000" stroke="#ffbf81" stroke-width="5" stroke-dasharray="28 972"/>
+  <path d="M302 89l10 9-10 9m260 -18 10 9-10 9m260 -18 10 9-10 9m260 -18 10 9-10 9M207 295l-10 9 10 9m1000 -18 -10 9 10 9" stroke="#80cab7" stroke-width="4"/>
+</g>
+<g transform="translate(180 98)">
+  <circle class="halo" style="animation-delay:-0.5s" r="69" fill="#5bf4be" opacity=".15"/>
+  <circle r="60" fill="#0d3333" stroke="#548f82" stroke-width="2"/>
+  <g fill="none" stroke="#81efd3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-34 -23h68M-34 0h68M-34 23h68"/><g fill="#082427" stroke="#ffbf81"><circle cx="15" cy="-23" r="7"/><circle cx="-16" r="7"/><circle cx="4" cy="23" r="7"/></g></g>
+  <text y="122" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="39" fill="#f6f9f0">Weigh</text>
+  <text y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#c0dad4">Set priorities</text>
+</g>
+<g transform="translate(440 98)">
+  <circle class="halo" style="animation-delay:0.41000000000000003s" r="69" fill="#5bf4be" opacity=".15"/>
+  <circle r="60" fill="#0d3333" stroke="#548f82" stroke-width="2"/>
+  <g fill="none" stroke="#81efd3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="-5" r="26"/><path d="M13 14l19 19"/><path stroke="#ffbf81" d="M-18 -5h24M-6 -17v24"/></g>
+  <text y="122" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="39" fill="#f6f9f0">Learn</text>
+  <text y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#c0dad4">Trace one case</text>
+</g>
+<g transform="translate(700 98)">
+  <circle class="halo" style="animation-delay:1.32s" r="69" fill="#5bf4be" opacity=".15"/>
+  <circle r="60" fill="#0d3333" stroke="#548f82" stroke-width="2"/>
+  <g fill="none" stroke="#81efd3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -14v13M-27 16v-17h54v17M0 -1v17"/><rect x="-15" y="-33" width="30" height="19" rx="4" stroke="#ffbf81"/><path d="M-35 16h16v16h-16zM-8 16h16v16h-16zM19 16h16v16h-16z"/></g>
+  <text y="122" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="39" fill="#f6f9f0">Plan</text>
+  <text y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#c0dad4">Split into phases</text>
+</g>
+<g transform="translate(960 98)">
+  <circle class="halo" style="animation-delay:2.23s" r="69" fill="#5bf4be" opacity=".15"/>
+  <circle r="60" fill="#0d3333" stroke="#548f82" stroke-width="2"/>
+  <g fill="none" stroke="#81efd3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-23 -15l-16 15 16 15M23 -15l16 15-16 15M9 -29l-18 58"/><path stroke="#ffbf81" d="M12 25l7 7 15 -16"/></g>
+  <text y="122" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="39" fill="#f6f9f0">Build</text>
+  <text y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#c0dad4">Test each phase</text>
+</g>
+<g transform="translate(1220 98)">
+  <circle class="halo" style="animation-delay:3.14s" r="69" fill="#5bf4be" opacity=".15"/>
+  <circle r="60" fill="#0d3333" stroke="#548f82" stroke-width="2"/>
+  <g fill="none" stroke="#81efd3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-32 0a32 32 0 0 1 56 -21l4 6M28 -31v16H12M32 0a32 32 0 0 1 -56 21l-4 -6M-28 31V15h16"/><path d="M-11 -7l8 7-8 7M3 7h10" stroke="#ffbf81"/></g>
+  <text y="122" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="39" fill="#f6f9f0">Reuse</text>
+  <text y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#c0dad4">Save the tool</text>
+</g>
+<rect x="355" y="281" width="690" height="48" fill="#082427"/>
+<text x="700" y="313" text-anchor="middle" fill="#ffca94" font-family="Arial,sans-serif" font-size="27" letter-spacing="1">The next project starts with what already works.</text>
+</svg>
