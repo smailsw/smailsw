@@ -1,18 +1,20 @@
 ![Ismail Assoualma · AI tools and experiments · Morocco](./field.svg)
 
-[Weigh the options](https://smailsw.github.io/#workflow) &nbsp; · &nbsp; [Explore the benchmarks](https://smailsw.github.io/#experiment) &nbsp; · &nbsp; [Watch RawBench](https://www.youtube.com/@rawbench)
+[My portfolio](https://smailsw.github.io/) &nbsp; · &nbsp; [Explore the benchmarks](https://smailsw.github.io/#experiment) &nbsp; · &nbsp; [Watch RawBench](https://www.youtube.com/@rawbench)
 
-I’m a full-stack developer in Morocco. **My first question on a new project is “What have I already built?”** I reuse features across projects. When agents keep solving the same problem, I turn the solution into a shared script they can call.
+I’m Ismail, a full-stack developer in Morocco. **I build software with AI, and I build tools for the agents I work with.**
+
+A lot of my projects start with a question that comes up while I’m building something else. Why did that request use so many tokens? Can two coding agents work on the same repo without overwriting each other? I like to turn those questions into small experiments, then share the code and the results.
 
 ### How I work with AI
 
-[![I weigh trade-offs, learn the architecture, plan in phases, test each phase and share tools across projects.](./workflow.svg)](https://smailsw.github.io/#workflow)
+[![How a project moves from research to tested code and reusable tools](./workflow.svg)](https://smailsw.github.io/#workflow)
 
-**Which idea is worth building?** I compare demand, effort and how much I can reuse. When one matters more, I give it more weight. Then I ask an agent to find evidence that could overturn my pick. [Change the weights yourself →](https://smailsw.github.io/#workflow)
+I use AI to challenge an idea before I invest in it. I compare options, ask for evidence against my favorite and decide what would change my mind.
 
-**What do I need to learn?** For unfamiliar architecture, I give AI one task. *Trace this click to the database and back. Show me only the files I need to change and where things could break.*
+When the architecture is new to me, I ask for a guided tour of **one real request**, from click to database. Once I can explain it myself, I have a frontier model plan the work in phases. Other models take on the implementation. I check the result of each phase against a test.
 
-**Who does what?** I ask a frontier model for a detailed plan, with a test for each phase. Other models implement one phase at a time. For a bug fix, I want to see the same test fail before the change and pass afterward.
+Before writing new code, I look for a feature I can reuse. If I catch agents repeating the same steps, I turn those steps into a shared script.
 
 ### [SlimAgent](https://github.com/smailsw/slimagent) · Why pay a model to copy data?
 
@@ -24,11 +26,11 @@ Across five synthetic tasks, SlimAgent used **40% fewer billed tokens** overall.
 
 [Try it offline](https://github.com/smailsw/slimagent/blob/main/examples/quickstart.py) · [Compare tasks](https://smailsw.github.io/#experiment) · [Read the methodology](https://github.com/smailsw/slimagent/blob/main/METHODOLOGY.md#5-end-to-end-validation)
 
-### [RawBench](https://www.youtube.com/@rawbench) · The 3× gap that disappeared
+### [RawBench](https://www.youtube.com/@rawbench) · AI tools in practice
 
-In one run, Claude Code used a third as many tokens to read the same docs. [I ran the experiment four times](https://www.youtube.com/watch?v=-xjdjWtSGOY). The averages came out to 71.8k, 72.2k and 79.5k tokens across the three methods.
+On my YouTube channel, I test how AI tools behave on real development tasks. I show the setup, what went wrong and what I’d do differently next time.
 
-Two other experiments turned into tools.
-
-- [Can my local agent read my whole home folder?](https://www.youtube.com/watch?v=_aauar91em0) → [OpenClaw Local Shield](https://github.com/RawBench/openclaw-local-shield)
-- [Why does Claude Code only see 4K tokens?](https://www.youtube.com/watch?v=FmIE9HJAS7g) → [Claude Ollama Doctor](https://github.com/RawBench/claude-ollama-doctor)
+- **Coding with agents** · [How I keep parallel agents from overwriting each other’s work](https://www.youtube.com/watch?v=a6RB6Fmw9wI)
+- **Benchmarks** · [Why a 3× gap in token use disappeared when I repeated the test](https://www.youtube.com/watch?v=-xjdjWtSGOY)
+- **Local models** · [Why Claude Code only saw 4K tokens](https://www.youtube.com/watch?v=FmIE9HJAS7g) · [Claude Ollama Doctor](https://github.com/RawBench/claude-ollama-doctor)
+- **Agent access** · [What OpenClaw can reach on your machine](https://www.youtube.com/watch?v=_aauar91em0) · [OpenClaw Local Shield](https://github.com/RawBench/openclaw-local-shield)
