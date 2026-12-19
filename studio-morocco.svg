@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 320" width="1440" height="320" role="img" aria-labelledby="name">
+  <title id="name">Ismail Assoualma · Full-stack developer in Morocco</title>
+  <defs>
+    <clipPath id="frame"><rect width="1440" height="320" rx="24"/></clipPath>
+    <clipPath id="window"><path d="M952 279v-67C886 80 1092 27 1146 -7c54 34 260 87 194 219v67Z"/></clipPath>
+    <linearGradient id="wall">
+      <stop stop-color="#071f26"/><stop offset=".54" stop-color="#0a3034"/><stop offset="1" stop-color="#0f514c"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#128c91"/><stop offset=".35" stop-color="#7ad4b7"/><stop offset=".65" stop-color="#ffbb76"/><stop offset="1" stop-color="#f07850"/>
+    </linearGradient>
+    <pattern id="tile" width="76" height="76" patternUnits="userSpaceOnUse">
+      <path d="M0 0h22L38 16 54 0h22v22L60 38l16 16v22H54L38 60 22 76H0V54l16-16L0 22ZM16 38V16h44v44H16ZM38 16l22 22-22 22-22-22Z" stroke="#76c3ac" stroke-width="1.5" fill="none"/>
+    </pattern>
+    <linearGradient id="light">
+      <stop offset=".36" stop-color="#09292e"/><stop offset=".72" stop-color="#09292e" stop-opacity="0"/>
+    </linearGradient>
+    <g id="palm" fill="#103d41">
+      <path d="M-8 115Q7 48 0 0Q16 51 5 115Z"/>
+      <path d="M0 0Q-39-45-63-2Q-39-14 0 0Q-54-10-47 36Q-33 11 0 0Q-32 8-18 41Q-16 20 0 0Q23 6 40 29Q42 0 0 0Q33-16 60-8Q34-40 0 0Q20-34 13-48Q-6-37 0 0Q-11-39-41-30Q-19-23 0 0"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="320" fill="url(#wall)"/>
+    <rect width="1440" height="320" fill="url(#tile)" opacity=".24"/>
+    <rect width="1440" height="320" fill="url(#light)"/>
+    <path d="M928 286v-70C864 73 1070 13 1146-32c76 45 282 105 218 248v70Z" fill="#0d4544" stroke="#e6b779" stroke-width="3"/>
+    <path d="M939 284v-72C876 76 1084 17 1146-21c62 38 270 97 207 233v72Z" fill="#082329"/>
+    <g clip-path="url(#window)">
+      <rect x="908" y="-8" width="460" height="290" fill="url(#sky)"/>
+      <circle cx="1171" cy="135" r="60" fill="#ffeaac"/>
+      <path d="M978 102h98m-44-13h71m132 31h93m-133 10h82" fill="none" stroke="#fff1c8" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+      <path d="M1082 66q9-2 15 6 4-9 13-10m-65 19q6-2 10 3 3-6 10-7" fill="none" stroke="#19545a" stroke-width="3" stroke-linecap="round"/>
+      <path d="M936 172l71-37 42 17 57-10 54 23 76-24 108 29v87H936Z" fill="#cc7257"/>
+      <path d="M936 210v-57h60v24h56v10h53v-21h34v24h50v-36h49v24h76v-23h34v87Z" fill="#a75142"/>
+      <path d="M1210 202v-85h30v85m-33-85v-6h36v6m-25-6V95h14v16l-7-25Z" fill="#175359"/>
+      <path d="M1225 99V77" stroke="#175359" stroke-width="3"/>
+      <circle cx="1225" cy="84" r="4" fill="#175359"/>
+      <path d="M929 261v-87h37v18h63v18h43v-31h16v22h62v-21h30v18h38v-11h34v-23h38v22h66v82Z" fill="#175359"/>
+      <path d="M1158 194h16m-66 21h23m54 0h18m15-85h15m26 50h25" stroke="#ffcb82" stroke-width="8" stroke-dasharray="5 5"/>
+      <use xlink:href="#palm" transform="translate(1286 132) scale(1.3)"/>
+      <use xlink:href="#palm" transform="translate(1329 168) scale(.87)"/>
+      <path d="M938 227h410v60H938Z" fill="#0d363b"/>
+    </g>
+    <path d="M778 275h662v45H722Z" fill="#061c23"/>
+    <path d="M780 275h660" stroke="#c58056" stroke-width="5"/>
+    <path d="M879 267l-26-130q-2-12 9-12h200q10 0 12 12l26 130Z" fill="#092631" stroke="#6ddbbf" stroke-width="4"/>
+    <path d="M871 142h189l21 107H892Z" fill="#114447"/>
+    <g transform="translate(900 158) skewX(11)" stroke-width="6" stroke-linecap="round">
+      <path d="M0 0h23M0 70h24M38 14h39m-26 28h44" stroke="#ffb16e"/>
+      <path d="M37 0h48M12 14h12m-1 14h45m14 0h55M24 42h14M12 56h50" stroke="#7ff5cb"/>
+      <path d="M99 0h25M91 14h17M76 56h39" stroke="#ebf9da"/>
+    </g>
+    <path d="M852 264h336l-12 12H873Z" fill="#6fbaad"/>
+    <path d="M884 265h213" stroke="#d4f7db" stroke-width="4"/>
+    <path d="M1226 221h48l-7 48h-34Z" fill="#e79a50" stroke="#ffe0a1" stroke-width="3"/>
+    <path d="M1231 233h38l-4 30h-30Z" fill="#994722"/>
+    <path d="M1251 232q-26-11-19-27 15 2 19 27-3-25 17-33 4 19-17 33" fill="#6fe6ad"/>
+    <path d="M1213 270h76l-10 6h-56Z" fill="#ffcd87"/>
+    <g font-family="Arial, sans-serif">
+      <text x="61" y="155" fill="#fcf9eb" font-size="95" font-weight="700" letter-spacing="-4">Ismail Assoualma</text>
+      <text x="67" y="226" fill="#8df1d1" font-size="49" letter-spacing="-1">Full-stack developer in Morocco</text>
+    </g>
+  </g>
+</svg>

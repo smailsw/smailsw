@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 860 380" width="860" height="380" role="img" aria-labelledby="title">
+  <title id="title">SlimAgent · Send row numbers 2 and 4 back instead of copying entire records</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0c4145"/><stop offset="1" stop-color="#298076"/>
+    </linearGradient>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#85e1c4" stroke-width="2" opacity=".3"/>
+    </pattern>
+    <g id="row" stroke="#082d30" stroke-width="6">
+      <rect width="318" height="66" rx="15"/>
+      <path d="M63 1v64" fill="none"/>
+      <path d="M88 25h80m24 0h51M88 43h45m23 0h127" stroke-linecap="round" stroke-width="9" opacity=".75"/>
+    </g>
+    <path id="spark" d="M0-21Q2-2 21 0Q2 2 0 21Q-2 2-21 0Q-2-2 0-21" fill="#ffdf95"/>
+  </defs>
+  <rect width="860" height="380" rx="26" fill="url(#background)"/>
+  <rect width="860" height="380" rx="26" fill="url(#grid)"/>
+  <circle cx="647" cy="189" r="149" fill="#ffb263"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M363 150H435L473 189M363 306H435L473 267V189H520" stroke="#092b31" stroke-width="25"/>
+    <path d="M363 150H435L473 189M363 306H435L473 267V189H520" stroke="#7df7cc" stroke-width="10"/>
+    <circle cx="473" cy="189" r="14" fill="#ffbd75" stroke="#07282c" stroke-width="7"/>
+  </g>
+  <g transform="translate(51 39)">
+    <use xlink:href="#row" fill="#72a59d"/>
+    <use xlink:href="#row" y="78" fill="#83f3c7"/>
+    <use xlink:href="#row" y="156" fill="#72a59d"/>
+    <use xlink:href="#row" y="234" fill="#83f3c7"/>
+    <g text-anchor="middle" font-family="monospace" font-size="43" font-weight="bold" fill="#082c32">
+      <text x="32" y="48">1</text><text x="32" y="126">2</text>
+      <text x="32" y="204">3</text><text x="32" y="282">4</text>
+    </g>
+  </g>
+  <g stroke="#07282c" stroke-width="8">
+    <rect x="524" y="119" width="288" height="169" rx="30" fill="#cc7546"/>
+    <rect x="513" y="104" width="288" height="169" rx="30" fill="#fff0cc"/>
+    <rect x="534" y="126" width="246" height="125" rx="16" fill="#0c393b"/>
+  </g>
+  <text x="657" y="216" fill="#87ffd4" font-family="monospace" font-size="68" font-weight="bold" text-anchor="middle">[2,4]</text>
+  <use xlink:href="#spark" x="490" y="69"/>
+  <use xlink:href="#spark" x="793" y="55"/>
+  <use xlink:href="#spark" x="755" y="330"/>
+</svg>
