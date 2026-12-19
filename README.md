@@ -1,36 +1,30 @@
-![Ismail Assoualma · AI tools and experiments · Morocco](./field.svg)
+## Ismail Assoualma
 
-[My portfolio](https://smailsw.github.io/) &nbsp; · &nbsp; [Explore the benchmarks](https://smailsw.github.io/#experiment) &nbsp; · &nbsp; [Watch RawBench](https://www.youtube.com/@rawbench)
+Full-stack developer in Morocco · [Portfolio](https://smailsw.github.io/) · [RawBench](https://www.youtube.com/@rawbench)
 
-I’m Ismail, a full-stack developer in Morocco. **I build software with AI, and I build tools for the agents I work with.**
+[![TrajetMaroc · Six passengers. One grand taxi.](./taxi.svg)](https://smailsw.github.io/#trajetmaroc)
 
-A lot of my projects start with a question that comes up while I’m building something else. Why did that request use so many tokens? Can two coding agents work on the same repo without overwriting each other? I like to turn those questions into small experiments, then share the code and the results.
+**Six train tickets or one grand taxi? Both estimates come to 300 MAD.** Then one friend misses the flight. [Which total changes?](https://smailsw.github.io/#trajetmaroc)
 
-### How I work with AI
+[TrajetMaroc](https://www.trajetmaroc.ma/en) helps people find transport in Morocco. An agent collects public fares. Code cleans the data and checks each route, direction and fare unit before human review. On the [airport route](https://www.trajetmaroc.ma/en/trajet/aeroport-mohammed-v-vers-casa-port), the train charges *per person* and the grand taxi *per journey*.
 
-[![How a project moves from research to tested code and reusable tools](./workflow.svg)](https://smailsw.github.io/#workflow)
+Google Search clicks nearly doubled from **788 to 1,567** (Nov 19–Dec 2 vs. Dec 3–16, 2026). [Outlook →](https://smailsw.github.io/#outlook)
 
-I use AI to challenge an idea before I invest in it. I compare options, ask for evidence against my favorite and decide what would change my mind.
+### [SlimAgent](https://github.com/smailsw/slimagent) · Two numbers will do
 
-When the architecture is new to me, I ask for a guided tour of **one real request**, from click to database. Once I can explain it myself, I have a frontier model plan the work in phases. Other models take on the implementation. I check the result of each phase against a test.
-
-Before writing new code, I look for a feature I can reuse. If I catch agents repeating the same steps, I turn those steps into a shared script.
-
-### [SlimAgent](https://github.com/smailsw/slimagent) · Why pay a model to copy data?
-
-If a model picks two records out of a hundred, it can reply with `2` and `4`. SlimAgent packs the input and lets Python look up the original records.
-
-[![60 trials per format. Minified JSON used 96,071 billed tokens with 56 exact matches. SlimAgent used 57,594 with 57 exact matches.](./tokens.svg)](https://smailsw.github.io/#experiment)
-
-Across five synthetic tasks, SlimAgent used **40% fewer billed tokens** overall. On log triage, Gemini Flash Lite missed records in all three runs with both formats.
-
-[Try it offline](https://github.com/smailsw/slimagent/blob/main/examples/quickstart.py) · [Compare tasks](https://smailsw.github.io/#experiment) · [Read the methodology](https://github.com/smailsw/slimagent/blob/main/METHODOLOGY.md#5-end-to-end-validation)
+If an agent picks rows `2` and `4`, why pay it to type both records back? Python already has them. Together with compact inputs, that cut billed tokens by **40%** versus minified JSON across five synthetic tasks. [Inspect the trade-offs →](https://smailsw.github.io/#experiment)
 
 ### [RawBench](https://www.youtube.com/@rawbench) · AI tools in practice
 
-On my YouTube channel, I test how AI tools behave on real development tasks. I show the setup, what went wrong and what I’d do differently next time.
+Experiments with [local models](https://www.youtube.com/watch?v=FmIE9HJAS7g), [parallel coding agents](https://www.youtube.com/watch?v=a6RB6Fmw9wI) and the occasional [3× win that disappears on repeat runs](https://www.youtube.com/watch?v=-xjdjWtSGOY).
 
-- **Coding with agents** · [How I keep parallel agents from overwriting each other’s work](https://www.youtube.com/watch?v=a6RB6Fmw9wI)
-- **Benchmarks** · [Why a 3× gap in token use disappeared when I repeated the test](https://www.youtube.com/watch?v=-xjdjWtSGOY)
-- **Local models** · [Why Claude Code only saw 4K tokens](https://www.youtube.com/watch?v=FmIE9HJAS7g) · [Claude Ollama Doctor](https://github.com/RawBench/claude-ollama-doctor)
-- **Agent access** · [What OpenClaw can reach on your machine](https://www.youtube.com/watch?v=_aauar91em0) · [OpenClaw Local Shield](https://github.com/RawBench/openclaw-local-shield)
+<details>
+<summary>How the work gets done</summary>
+
+![Weigh priorities, learn the architecture, plan in phases, test and reuse.](./workflow.svg)
+
+Research starts with evidence against the favorite idea. New architecture gets a one-request walkthrough. A frontier model maps out the phases, other models implement them, and tests decide what passes. Anything predictable enough to repeat becomes a shared script.
+
+[Explore the workflow](https://smailsw.github.io/#workflow) · [OpenClaw Local Shield](https://github.com/RawBench/openclaw-local-shield) · [Claude Ollama Doctor](https://github.com/RawBench/claude-ollama-doctor)
+
+</details>
