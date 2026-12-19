@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="246" viewBox="0 0 1400 246" role="img" aria-labelledby="title">
+<title id="title">SlimAgent used 57,594 billed tokens with 57 of 60 exact matches. Minified JSON used 96,071 with 56 of 60.</title>
+<rect width="1400" height="246" rx="18" fill="#0c292b"/>
+<g font-family="Arial, sans-serif" fill="#f7faf5">
+<text x="42" y="59" font-size="27" fill="#a4ccc6">Billed tokens across four models</text>
+<text x="1310" text-anchor="end" y="59" font-size="27" fill="#a4ccc6">Exact matches</text>
+<g transform="translate(42 112)">
+<text y="10" font-size="30" font-weight="bold">Minified JSON</text>
+<rect x="250" y="-15" height="30" width="615" fill="#183c3d" rx="6"/>
+<rect x="250" y="-15" height="30" width="615" fill="#f2bd86" rx="6"/>
+<text x="1016" y="11" text-anchor="end" font-family="monospace" font-size="32">96,071</text>
+<text x="1268" y="11" text-anchor="end" font-family="monospace" font-size="32">56 / 60</text>
+</g>
+<g transform="translate(42 186)">
+<text y="10" font-size="30" font-weight="bold">SlimAgent</text>
+<rect x="250" y="-15" height="30" width="615" fill="#183c3d" rx="6"/>
+<rect x="250" y="-15" height="30" width="369" fill="#68edc9" rx="6"/>
+<text x="1016" y="11" text-anchor="end" font-family="monospace" font-size="32">57,594</text>
+<text x="1268" y="11" text-anchor="end" font-family="monospace" font-size="32">57 / 60</text>
+</g>
+</g></svg>

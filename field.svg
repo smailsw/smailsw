@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 320" width="1440" height="320" role="img" aria-labelledby="title">
+<title id="title">Ismail Assoualma · AI tools and experiments · Morocco</title>
+<style>@media (prefers-reduced-motion: no-preference){.spin{animation:turn 90s linear infinite}}@keyframes turn{to{transform:rotate(360deg)}}</style>
+<rect width="1440" height="320" rx="22" fill="#082427"/>
+<rect width="1440" height="320" rx="22" fill="url(#dots)"/>
+<g transform="translate(1144 160)"><defs>
+  <radialGradient id="halo"><stop stop-color="#126058"/><stop offset="1" stop-color="#082427" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.4" fill="#7ccabe" opacity=".35"/></pattern>
+  <g id="petal" fill="none" stroke-linejoin="round">
+    <path d="M0 -24 Q-89 -94 0 -194 Q89 -94 0 -24Z" stroke="#ffbc79" stroke-width="2.6" opacity="1.00"/>
+    <path d="M0 -27 Q-85 -94 0 -188 Q85 -94 0 -27Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.95"/>
+    <path d="M0 -30 Q-81 -94 0 -182 Q81 -94 0 -30Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.91"/>
+    <path d="M0 -33 Q-77 -94 0 -176 Q77 -94 0 -33Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.86"/>
+    <path d="M0 -36 Q-73 -94 0 -170 Q73 -94 0 -36Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.82"/>
+    <path d="M0 -39 Q-69 -94 0 -164 Q69 -94 0 -39Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.78"/>
+    <path d="M0 -42 Q-65 -94 0 -158 Q65 -94 0 -42Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.73"/>
+    <path d="M0 -45 Q-61 -94 0 -152 Q61 -94 0 -45Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.69"/>
+    <path d="M0 -48 Q-57 -94 0 -146 Q57 -94 0 -48Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.64"/>
+    <path d="M0 -51 Q-53 -94 0 -140 Q53 -94 0 -51Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.59"/>
+    <path d="M0 -54 Q-49 -94 0 -134 Q49 -94 0 -54Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.55"/>
+    <path d="M0 -57 Q-45 -94 0 -128 Q45 -94 0 -57Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.51"/>
+    <path d="M0 -60 Q-41 -94 0 -122 Q41 -94 0 -60Z" stroke="#65f3cf" stroke-width="1.4" opacity="0.46"/>
+    <path d="M0 -209v-19 M0 -9v-11" stroke="#ffbc79" stroke-width="3"/>
+    <circle cy="-195" r="4.5" fill="#ffbc79"/>
+  </g>
+</defs>
+<circle r="310" fill="url(#halo)"/>
+<circle r="227" fill="none" stroke="#96dcc9" opacity=".5" stroke-dasharray="2 9"/>
+<g class="spin">
+  <use xlink:href="#petal" transform="rotate(0)"/>
+  <use xlink:href="#petal" transform="rotate(45)"/>
+  <use xlink:href="#petal" transform="rotate(90)"/>
+  <use xlink:href="#petal" transform="rotate(135)"/>
+  <use xlink:href="#petal" transform="rotate(180)"/>
+  <use xlink:href="#petal" transform="rotate(225)"/>
+  <use xlink:href="#petal" transform="rotate(270)"/>
+  <use xlink:href="#petal" transform="rotate(315)"/>
+</g>
+<circle r="6" fill="#ffbc79"/></g>
+<g font-family="Arial, sans-serif">
+  <path d="M70 70h60" stroke="#ffbc79" stroke-width="5"/>
+  <text x="150" y="79" fill="#ffca94" font-size="26" font-family="monospace" letter-spacing="3">MOROCCO / @smailsw</text>
+  <text x="64" y="183" font-weight="700" fill="#f5faf2" font-size="94" letter-spacing="-4">Ismail Assoualma</text>
+  <text x="69" y="254" fill="#90ead4" font-size="39">AI tools, local models and experiments</text>
+</g>
+</svg>
